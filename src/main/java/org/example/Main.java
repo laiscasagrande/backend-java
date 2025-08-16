@@ -120,6 +120,20 @@ public class Main {
         System.out.print("Seu IMC: " + calculoImc);
     }
 
+    static void exercicio08() {
+        Scanner scanner = new Scanner(System.in);
 
+        System.out.print("Digite o nome completo do cliente: ");
+        String nome = scanner.nextLine();
 
+        int numeroCaracteres = nome.replace(" ", "").length();
+
+        String nomeMaiusculo = nome.toUpperCase();
+
+        boolean contemSilva = nome.toLowerCase().contains("silva");
+
+        System.out.println("Número de caracteres: " + numeroCaracteres);
+        System.out.println("Maiúsculas: " + nomeMaiusculo);
+        System.out.println("Contém \"Silva\": " + contemSilva);
+    }
 }
